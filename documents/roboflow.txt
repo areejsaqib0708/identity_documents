@@ -1,0 +1,63 @@
+https://universe.roboflow.com/hassaan-efofo/id-card-edge-detection/images/165Ny1nUqmjAOGK0kbiq?browseQuery=true
+
+
+
+https://universe.roboflow.com/hassaan-efofo/id-card-edge-detection/images/0jxE6JqMINMi8n3jS8lX?browseQuery=true
+
+
+https://universe.roboflow.com/idmeta-workspace-wk85h/id-card-localizer/images/0QnznPVBEJpxpfZ3BIvj?browseQuery=true
+
+https://universe.roboflow.com/idmeta-workspace-wk85h/id-card-localizer/images/0HBDAmAbwwvVx2lEVjKH?browseQuery=true
+
+https://universe.roboflow.com/idmeta-workspace-wk85h/id-card-localizer/images/0DNoweETK0Ng6Jvnq0vw?browseQuery=true
+
+https://universe.roboflow.com/card-detector/text-classification-thai-id-card-loss/images/4vtZ4kgsxNlngcT3ajzm?browseQuery=true
+
+https://universe.roboflow.com/loganqin/id-card-8apvj/images/0dqtrhHKAk2sh643FQzM?browseQuery=true
+
+https://universe.roboflow.com/loganqin/id-card-8apvj/images/17We4BeYCtQdiOUpankD?queryText=&pageSize=100&startingIndex=0&browseQuery=true
+
+https://universe.roboflow.com/ip2-kbjz5/identity-card-segmentation/images/38irvwVZ5wLoEB56U2xw?browseQuery=true
+
+https://universe.roboflow.com/kyc-apylc/kyc-y274i/images/0Ivc2UWpWkpK6HZeCZRU?browseQuery=true
+
+https://universe.roboflow.com/loganqin/id-card-8apvj/images/1C3bY82DYWSTCaYDypL7?queryText=&pageSize=100&startingIndex=0&browseQuery=true
+
+https://universe.roboflow.com/new-workspace-zt9vu/document-detector-csahf/images/0QXLAWmNz1FhmEY2ZELb?queryText=&pageSize=100&startingIndex=0&browseQuery=true
+
+https://universe.roboflow.com/new-workspace-zt9vu/document-detector-csahf/images/1LByHY2q0s6DXJoOLAnk?queryText=&pageSize=100&startingIndex=0&browseQuery=true
+
+
+
+
+{
+  "reference": "test_{{$timestamp}}",
+  "country": "",
+  "language": "en",
+  "email": "test@example.com",
+  "verification_mode": "any",
+  "allow_offline": "1",
+  "allow_online": "0",
+  "show_consent": "0",
+  "show_privacy_policy": "0",
+  "document": {
+    "proof": "",
+    "additional_proof": "",
+    "supported_types": [
+      "id_card",
+      "passport",
+      "driving_license"
+    ],
+    "name": {
+      "first_name": "",
+      "last_name": ""
+    },
+    "dob": "",
+    "document_number": "",
+    "backside_proof_required": "0",
+    "allow_offline": "1",
+    "allow_online": "0"
+  }
+}
+
+
